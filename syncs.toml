@@ -131,6 +131,7 @@ alert_types = [
   "ServerMem",
   "ServerDisk",
   "StackStateChange",
+  "StackUnhealthy",
   "ProcedureFailed",
   "ActionFailed",
   "BuildFailed",
