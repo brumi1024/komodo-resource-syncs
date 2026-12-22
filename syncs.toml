@@ -138,14 +138,8 @@ alert_types = [
   "ResourceSyncPendingUpdates",
 ]
 
-# Suppress alerts during the nightly Global Auto Update window — transient
-# StackStateChange events during redeploys would otherwise page.
-[[alerter.config.maintenance_windows]]
-name = "Global Auto Update"
-schedule_format = "English"
-schedule = "Every day at 02:55"
-duration_minutes = 20
-
+# The nightly Global Auto Update is covered by maintenance windows on the servers,
+# set in Komodo and not in this file.
 [alerter.config.endpoint]
 type = "Ntfy"
 [alerter.config.endpoint.params]
